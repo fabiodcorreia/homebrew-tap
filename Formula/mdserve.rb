@@ -1,16 +1,16 @@
 class Mdserve < Formula
   desc "Lightweight markdown server with live reload"
   homepage "https://github.com/fabiodcorreia/mdserve"
-  version "0.2.0"
+  version "0.2.1"
   license "AGPL-3.0"
   on_macos do
     on_arm do
-      url "https://github.com/fabiodcorreia/mdserve/releases/download/v0.2.0/mdserve-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a3aeba00828cfe3207ca6e0a6af649e2c55fa5fb5c4b8c68be5a9f1258a81fef"
+      url "https://github.com/fabiodcorreia/mdserve/releases/download/v0.2.1/mdserve-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "5cd428b2ef060210410afa8652d906b523d65e3fccdd31155c751f0b3a9b9a6e"
     end
     on_intel do
-      url "https://github.com/fabiodcorreia/mdserve/releases/download/v0.2.0/mdserve-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2f65a7bc10692b523c2e5ba6c06a895bada0e0c2765c51553ead32dab4f972a1"
+      url "https://github.com/fabiodcorreia/mdserve/releases/download/v0.2.1/mdserve-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "56b848046fa056ccdc688c68cc468b2155ffae700c30d773b4b04425a3898afc"
     end
   end
   def install
